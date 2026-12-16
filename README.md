@@ -42,6 +42,7 @@ Toda a especificação está em [`manifest/`](./manifest/):
 
 - [Abstract](./manifest/ABSTRACT.md) — Manifesto fundador (PT)
 - [Abstract](./manifest/ABSTRACT.en.md) — Founding manifesto (EN)
+- [Evidências e Alinhamento Institucional](./evidencias/README.md) — Referências externas e alinhamento de Estado (EV-001 G20 Miami 2026)
 
 ### Especificações técnicas
 
